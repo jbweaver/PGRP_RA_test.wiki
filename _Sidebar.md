@@ -4,3 +4,4 @@
 * Project Management
   - [GitHub Commits](https://github.com/jbweaver/JH_ICDS/wiki/GitHub-Commits)
 * [Coding Principles](https://github.com/jbweaver/JH_ICDS/wiki/Coding-Principles)
+* [Coding Style](https://github.com/jbweaver/JH_ICDS/wiki/Coding-Style)
